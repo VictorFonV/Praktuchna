@@ -1,0 +1,351 @@
+body{
+    background-color: #171A21;
+}
+header{
+   background-color: #1B2838; 
+   display: flex;
+   padding-left: 250px;
+   border-radius: 15px;
+   border: 5px solid black;
+   font-size: 30px;
+}
+nav{
+    padding-left: 750px;
+    padding-top: 37px;
+    font-size: 50px;
+}
+.nava{
+    color: #000;
+}
+#layout{
+    display: grid;
+            grid-template-columns: 2.2fr 0.4fr;
+            gap: 8px;
+            min-height: 0;
+}
+#layout {
+    display: flex;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 24px auto;
+    padding: 0 16px;
+    align-items: flex-start;
+}
+
+.store-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.store-aside {
+    width: 240px;
+    flex-shrink: 0;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.section-head h2 {
+    margin: 0;
+    color: #000000;
+}
+
+.search-input {
+    background: #1B2838;
+    border: 1px solid #080d11;
+    color: #e5eef5;
+    padding: 8px 12px;
+    border-radius: 4px;
+    width: 220px;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #66c0f4;
+}
+
+/* Головна картка (#div1ct) */
+.featured-card {
+    display: flex;
+    background: #1B2838;
+    border: 1px solid #2a475e;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.featured-cover {
+    width: 45%;
+    min-height: 230px;
+    background: #171A21;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5c7e96;
+    font-size: 14px;
+}
+
+.featured-info {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.featured-info h3 {
+    margin: 0;
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.featured-info p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #acb9c4;
+}
+
+.badge {
+    align-self: flex-start;
+    background: #1B2838;
+    color: #66c0f4;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 3px;
+}
+
+.tags {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.tags span {
+    background: #1B2838;
+    color: #8f98a0;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 3px;
+}
+
+.price-row {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.discount {
+    background: #4c6b22;
+    color: #beee11;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 3px 6px;
+    border-radius: 3px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #738391;
+    font-size: 13px;
+}
+
+.price {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.btn-buy {
+    margin-left: auto;
+    background: #5c7e10;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn-buy:hover {
+    background: #739c17;
+}
+
+
+.sub-title {
+    margin: 0 0 12px;
+    color: #e5eef5;
+    font-size: 16px;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.game-card {
+    background: #1B2838;
+    border: 1px solid #2a475e;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.game-thumb {
+    height: 120px;
+    background: #171A21;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5c7e96;
+    font-size: 13px;
+}
+
+.game-body {
+    padding: 12px;
+}
+
+.game-body h4 {
+    margin: 0 0 4px;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.game-genre {
+    font-size: 12px;
+    color: #8f98a0;
+}
+
+.game-footer {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.price.free {
+    color: #a4d007;
+}
+
+.btn-small {
+    margin-left: auto;
+    background: #2a475e;
+    color: #66c0f4;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.btn-small:hover {
+    background: #3b6180;
+    color: #ffffff;
+}
+
+/* Бокова панель (aside) */
+.aside-block {
+    background: #1B2838;
+    border: 1px solid #2a475e;
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.aside-block h3 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    color: #66c0f4;
+    text-transform: uppercase;
+}
+
+.category-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.category-list li {
+    margin-bottom: 6px;
+}
+
+.category-list a {
+    color: #c7d5e0;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.category-list a:hover {
+    color: #ffffff;
+}
+
+/* Футер */
+.site-footer {
+    background: #1B2838;
+    border-top: 1px solid #2a475e;
+    margin-top: 40px;
+    padding: 20px 16px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    font-size: 14px;
+    color: #8f98a0;
+}
+
+.footer-content h4 {
+    margin: 0 0 4px;
+    color: #e5eef5;
+}
+
+.footer-content p {
+    margin: 0;
+}
+
+.footer-links {
+    display: flex;
+    gap: 16px;
+}
+
+.footer-links a {
+    color: #8f98a0;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #66c0f4;
+}
+
+
+@media (max-width: 768px) {
+    #layout,
+    .featured-card,
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .store-aside,
+    .featured-cover {
+        width: 100%;
+    }
+
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+}
+#img1{
+    height: 250px;
+    width: 400px;
+
+}
+#img2{
+    height: 120px;
+    width: 500px;
+}
