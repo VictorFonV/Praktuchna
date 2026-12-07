@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Game <b>Store</b></h1>  
+        <nav>
+            <a class="nava" href="main.html">Головна</a> | 
+            <a class="nava" href="home.html">Бібліотека</a> 
+        </nav>
+    </header>
+<div id="layout">
+    <main class="store-main">
+        <div class="section-head">
+            <h2>Магазин</h2>
+            <input type="search" class="search-input" placeholder="Пошук ігор...">
+        </div>
+
+        <div class="layout2">
+            <div id="div1ct">
+                <div class="featured-card">
+                    <div class="featured-cover"><img id="img1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTayEzuyKix8StWh2FO3p5lPGdklarNkbuJJ8YweT_jjQ&s=10" alt=""></div>
+                    <div class="featured-info">
+                        <span class="badge">Хіт продажів</span>
+                        <h3>CyberPunk 2077</h3>
+                        <p>Атмосферна екшен-RPG у відкритому світі з нелінійним сюжетом та кооперативом.</p>
+                        <div class="tags">
+                            <span>RPG</span>
+                            <span>Екшен</span>
+                            <span>Відкритий світ</span>
+                        </div>
+                        <div class="price-row">
+                            <span class="discount">-35%</span>
+                            <span class="old-price">899 ₴</span>
+                            <span class="price">584 ₴</span>
+                            <a href="#" class="btn-buy">У кошик</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="div2ct">
+                <h3 class="sub-title">Популярні та зі знижкою</h3>
+                <div class="games-grid">
+                    <article class="game-card">
+                        <div class="game-thumb">Фото 1</div>
+                        <div class="game-body">
+                            <h4>Hollow Knight</h4>
+                            <span class="game-genre">Інді, Платформер</span>
+                            <div class="game-footer">
+                                <span class="price">299 ₴</span>
+                                <a href="#" class="btn-small">Купити</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="game-card">
+                        <div class="game-thumb">Фото 2</div>
+                        <div class="game-body">
+                            <h4>Baldur's Gate 3</h4>
+                            <span class="game-genre">Пригоди</span>
+                            <div class="game-footer">
+                                <span class="discount">-50%</span>
+                                <span class="price">349 ₴</span>
+                                <a href="#" class="btn-small">Купити</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="game-card">
+                        <div class="game-thumb">Elden Ring</div>
+                        <div class="game-body">
+                            <h4>Elden Ring</h4>
+                            <span class="game-genre">Перегони</span>
+                            <div class="game-footer">
+                                <span class="price">450 ₴</span>
+                                <a href="#" class="btn-small">Купити</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="game-card">
+                        <div class="game-thumb">Stradew Volley</div>
+                        <div class="game-body">
+                            <h4>Stradew Volley</h4>
+                            <span class="game-genre">Виживання</span>
+                            <div class="game-footer">
+                                <span class="price free">Безкоштовно</span>
+                                <a href="#" class="btn-small">Грати</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Бокова панель -->
+    <aside class="store-aside">
+        <div class="aside-block">
+            <h3>Категорії</h3>
+            <ul class="category-list">
+                <li><a href="#">Усі ігри</a></li>
+                <li><a href="#">Безкоштовні</a></li>
+                <li><a href="#">Екшен</a></li>
+                <li><a href="#">RPG</a></li>
+                <li><a href="#">Стратегії</a></li>
+                <li><a href="#">Інді</a></li>
+            </ul>
+        </div>
+
+        <div class="aside-block">
+            <h3>Фільтри</h3>
+            <ul class="category-list">
+                <li><a href="#">Зі знижкою</a></li>
+                <li><a href="#">Новинки</a></li>
+                <li><a href="#">До 300 ₴</a></li>
+            </ul>
+        </div>
+    </aside>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div>
+            <h4>Наші контакти</h4>
+            <p>support@gamestore.ua • Telegram: @gamestore_ua</p>
+        </div>
+        <div class="footer-links">
+            <a href="#">Про нас</a>
+            <a href="#">Підтримка</a>
+            <a href="#">Правила</a>
+        </div>
+    </div>
+</footer>
+</body>
