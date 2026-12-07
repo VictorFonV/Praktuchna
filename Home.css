@@ -1,0 +1,202 @@
+body {
+  margin: 0;
+  color: #ddd;
+  background: #171a21;
+  font: 14px Arial, sans-serif;
+}
+
+header {
+  padding: 12px 20px;
+  background: #171a21;
+}
+
+header small {
+  color: #9da4ae;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+nav a:nth-child(2) {
+  color: #66c0f4;
+}
+
+.page {
+  display: flex;
+  height: calc(100vh - 75px);
+}
+
+aside {
+  width: 220px;
+  padding: 12px;
+  overflow-y: auto;
+  background: #1b2838;
+}
+
+input {
+  width: 100%;
+  padding: 9px;
+  box-sizing: border-box;
+  color: white;
+  background: #111820;
+  border: 1px solid #344252;
+}
+
+aside h3 {
+  margin: 18px 0 8px;
+  color: #9da4ae;
+  font-size: 12px;
+}
+
+.game-link {
+  display: block;
+  width: 100%;
+  padding: 7px;
+  color: #c7d5e0;
+  text-align: left;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.game-link:hover {
+  background: #34495e;
+  color: white;
+}
+
+.game-link[hidden] {
+  display: none;
+}
+
+main {
+  flex: 1;
+  min-width: 0;
+  padding: 22px;
+  overflow-y: auto;
+  background: #1b2838;
+}
+
+h1,
+h2 {
+  font-weight: normal;
+}
+
+h1 {
+  font-size: 21px;
+}
+
+h2 {
+  margin-top: 28px;
+  font-size: 18px;
+}
+
+.note {
+  color: #9da4ae;
+  font-size: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.news {
+  flex: 0 0 240px;
+  color: #ddd;
+}
+
+.news img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+}
+
+.news p {
+  margin: 6px 0;
+}
+
+.game {
+  position: relative;
+  flex: 0 0 140px;
+  height: 195px;
+  padding: 0;
+  overflow: hidden;
+  background: #111820;
+  border: 0;
+  cursor: pointer;
+}
+
+.game img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.game span {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 20px 6px 7px;
+  color: white;
+  text-align: left;
+  background: linear-gradient(transparent, #111820);
+}
+
+.played {
+  flex: 0 0 270px;
+  background: #111820;
+}
+
+.played img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+}
+
+.played div {
+  padding: 10px;
+}
+
+.played button {
+  padding: 10px 18px;
+  color: white;
+  background: #67b444;
+  border: 0;
+  cursor: pointer;
+}
+
+footer {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 220px;
+  padding: 8px 14px;
+  color: #9da4ae;
+  background: #171a21;
+}
+
+@media (max-width: 650px) {
+  aside {
+    width: 150px;
+    padding: 8px;
+  }
+
+  main {
+    padding: 14px;
+  }
+
+  footer {
+    left: 150px;
+  }
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elden Ring | Game Store</title>
+  <link rel="stylesheet" href="card.css">
+</head>
+<body>
+  <header>
+    <small>Game Store | Вигляд | Друзі | Ігри | Довідка</small>
+    <nav>
+      <a href="main.html">МАГАЗИН</a>
+      <a href="Home.html">БІБЛІОТЕКА</a>
+      <a href="#">СПІЛЬНОТА</a>
+      <a href="#">ПРОФІЛЬ</a>
+    </nav>
+  </header>
+
+  <aside class="sidebar">
+    <strong>Бібліотека</strong>
+    <p><input placeholder="Пошук ігор"></p>
+    <p>ІГРИ ТА ПРОГРАМИ</p>
+    <a class="game-link selected" href="card.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg" alt="">Elden Ring</a>
+    <a class="game-link" href="Home.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg" alt="">Cyberpunk 2077</a>
+    <a class="game-link" href="Home.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg" alt="">Hades</a>
+    <a class="game-link" href="Home.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg" alt="">Hollow Knight</a>
+    <a class="game-link" href="Home.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg" alt="">Baldur's Gate 3</a>
+    <a class="game-link" href="Home.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg" alt="">Stardew Valley</a>
+    <a class="game-link" href="Home.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg" alt="">The Witcher 3</a>
+    <a class="game-link" href="Home.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg" alt="">Counter-Strike 2</a>
+    <a class="game-link" href="Home.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/570/header.jpg" alt="">Dota 2</a>
+    <a class="game-link" href="Home.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg" alt="">Terraria</a>
+  </aside>
+
+  <main class="main">
+    <div class="hero">
+      <div class="logo">ELDEN RING</div>
+    </div>
+
+    <div class="game-bar">
+      <button class="play" id="play" onclick="playGame()">▶ ГРАТИ</button>
+      <div class="game-info"><strong>☁ Хмарні збереження</strong>Синхронізовано</div>
+      <div class="game-info"><strong>Останній запуск</strong>Сьогодні</div>
+      <div class="game-info"><strong>◷ Ви грали</strong>32,4 год.</div>
+    </div>
+
+    <div class="tabs">
+      <span>Сторінка в магазині</span>
+      <span>Доп. контент</span>
+      <span>Спільнота</span>
+      <span>Предмети за очки</span>
+      <span>Обговорення</span>
+      <span>Посібники</span>
+    </div>
+
+    <div class="columns">
+      <section class="updates">
+        <div class="box feedback">
+          <p><b>Ви грали 32 год.</b><br>Порекомендували б цю гру друзям?</p>
+          <button>👍 Так</button>
+          <button>👎 Ні</button>
+          <button>Можливо, пізніше</button>
+        </div>
+
+        <div class="box">
+          <h3>ОБРАНЕ</h3>
+          <b>Невелике оновлення</b>
+          <p>Останні новини гри</p>
+        </div>
+
+        <h3>АКТИВНІСТЬ</h3>
+        <p class="game-info">Розкажіть про цю гру друзям...</p>
+
+        <p class="game-info">18 ЛИСТОПАДА</p>
+        <div class="update">
+          <img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/library_600x900.jpg" alt="Elden Ring">
+          <div>
+            <h3>ОНОВЛЕННЯ ГРИ</h3>
+            <b>Останні новини Elden Ring</b>
+            <p>Переглянь нові пригоди, зміни та новини гри.</p>
+          </div>
+        </div>
+
+        <p class="game-info">7 ЖОВТНЯ</p>
+        <div class="update">
+          <img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg" alt="Elden Ring">
+          <div>
+            <h3>НОВИНИ ГРИ</h3>
+            <b>Досліджуй Межизем'я</b>
+            <p>Вирушай у подорож, знаходь нові місця та зустрічай незвичних персонажів.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="right">
+        <div class="box">
+          <h3>ЗАМІТКИ</h3>
+          <p>Нова нотатка</p>
+        </div>
+
+        <div class="box">
+          <h3>КОЛЕКЦІЙНІ КАРТКИ</h3>
+          <b>Погаслий</b>
+          <p>100 досвіду<br>Не зібрано карток: 8</p>
+          <div class="cards">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/library_600x900.jpg" alt="">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/1091500/library_600x900.jpg" alt="">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/1145360/library_600x900.jpg" alt="">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/367520/library_600x900.jpg" alt="">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/1086940/library_600x900.jpg" alt="">
+          </div>
+        </div>
+
+        <div class="box">
+          <h3>ДОДАТКОВИЙ КОНТЕНТ</h3>
+          <img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg" alt="Elden Ring">
+          <p>Переглянути доповнення в магазині</p>
+        </div>
+
+        <div class="box">
+          <h3>МАЙСТЕРНЯ GAME STORE</h3>
+          <b>Нові роботи спільноти</b>
+          <p>Переглянь посібники та записи про Elden Ring.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>Game Store | Завантаження завершено | Друзі та чат</footer>
+
+  <script>
+    function playGame() {
+      document.getElementById("play").textContent = "ЗАПУЩЕНО";
+    }
+  </script>
+</body>
+</html>
