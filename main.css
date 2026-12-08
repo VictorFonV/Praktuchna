@@ -56,8 +56,8 @@ nav{
 
 .search-input {
     background: #1B2838;
-    border: 1px solid #080d11;
-    color: #e5eef5;
+    border: 3px solid #000000;
+    color: #000000;
     padding: 8px 12px;
     border-radius: 4px;
     width: 220px;
@@ -65,14 +65,14 @@ nav{
 
 .search-input:focus {
     outline: none;
-    border-color: #66c0f4;
+    border-color: #000000;
 }
 
 /* Головна картка (#div1ct) */
 .featured-card {
     display: flex;
     background: #1B2838;
-    border: 1px solid #2a475e;
+    border: 3px solid #000000;
     border-radius: 6px;
     overflow: hidden;
     margin-bottom: 24px;
@@ -85,7 +85,7 @@ nav{
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #5c7e96;
+    color: #000000;
     font-size: 14px;
 }
 
@@ -100,20 +100,20 @@ nav{
 .featured-info h3 {
     margin: 0;
     font-size: 22px;
-    color: #ffffff;
+    color: #000000;
 }
 
 .featured-info p {
     margin: 0;
     font-size: 14px;
     line-height: 1.4;
-    color: #acb9c4;
+    color: #000000;
 }
 
 .badge {
     align-self: flex-start;
     background: #1B2838;
-    color: #66c0f4;
+    color: #000000;
     font-size: 12px;
     padding: 3px 8px;
     border-radius: 3px;
@@ -127,7 +127,7 @@ nav{
 
 .tags span {
     background: #1B2838;
-    color: #8f98a0;
+    color: #000000;
     font-size: 12px;
     padding: 3px 8px;
     border-radius: 3px;
@@ -151,19 +151,19 @@ nav{
 
 .old-price {
     text-decoration: line-through;
-    color: #738391;
+    color: #000000;
     font-size: 13px;
 }
 
 .price {
-    color: #ffffff;
+    color: #000000;
     font-weight: bold;
 }
 
 .btn-buy {
     margin-left: auto;
     background: #5c7e10;
-    color: #ffffff;
+    color: #000000;
     text-decoration: none;
     padding: 8px 14px;
     border-radius: 4px;
@@ -177,7 +177,7 @@ nav{
 
 .sub-title {
     margin: 0 0 12px;
-    color: #e5eef5;
+    color: #000000;
     font-size: 16px;
 }
 
@@ -189,7 +189,7 @@ nav{
 
 .game-card {
     background: #1B2838;
-    border: 1px solid #2a475e;
+    border: 3px solid #000000;
     border-radius: 6px;
     overflow: hidden;
 }
@@ -200,7 +200,7 @@ nav{
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #5c7e96;
+    color: #000000;
     font-size: 13px;
 }
 
@@ -210,13 +210,13 @@ nav{
 
 .game-body h4 {
     margin: 0 0 4px;
-    color: #ffffff;
+    color: #000000;
     font-size: 16px;
 }
 
 .game-genre {
     font-size: 12px;
-    color: #8f98a0;
+    color: #000000;
 }
 
 .game-footer {
@@ -232,8 +232,8 @@ nav{
 
 .btn-small {
     margin-left: auto;
-    background: #2a475e;
-    color: #66c0f4;
+    background: #1B2838;
+    color: #000000;
     text-decoration: none;
     padding: 5px 10px;
     border-radius: 3px;
@@ -241,14 +241,13 @@ nav{
 }
 
 .btn-small:hover {
-    background: #3b6180;
-    color: #ffffff;
+    background: #1B2838;
+    color: #000000;
 }
 
-/* Бокова панель (aside) */
 .aside-block {
     background: #1B2838;
-    border: 1px solid #2a475e;
+    border: 3px solid #000000;
     border-radius: 6px;
     padding: 16px;
     margin-bottom: 16px;
@@ -257,7 +256,7 @@ nav{
 .aside-block h3 {
     margin: 0 0 10px;
     font-size: 15px;
-    color: #66c0f4;
+    color: #000000;
     text-transform: uppercase;
 }
 
@@ -272,19 +271,18 @@ nav{
 }
 
 .category-list a {
-    color: #c7d5e0;
+    color: #000000;
     text-decoration: none;
     font-size: 14px;
 }
 
 .category-list a:hover {
-    color: #ffffff;
+    color: #000000;
 }
 
-/* Футер */
 .site-footer {
     background: #1B2838;
-    border-top: 1px solid #2a475e;
+    border: 5px solid black;
     margin-top: 40px;
     padding: 20px 16px;
 }
@@ -297,12 +295,13 @@ nav{
     align-items: center;
     gap: 16px;
     font-size: 14px;
-    color: #8f98a0;
-}
+    color: #000000;
+    padding-left: 500px;
+}   
 
 .footer-content h4 {
     margin: 0 0 4px;
-    color: #e5eef5;
+    color: #000000;
 }
 
 .footer-content p {
@@ -315,12 +314,12 @@ nav{
 }
 
 .footer-links a {
-    color: #8f98a0;
+    color: #000000;
     text-decoration: none;
 }
 
 .footer-links a:hover {
-    color: #66c0f4;
+    color: #000000;
 }
 
 
